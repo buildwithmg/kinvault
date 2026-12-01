@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ===== Static launcher shortcuts (long-press the app icon) and Assistant bindings ===== -->
+    <shortcut android:shortcutId="expiring" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_expiring" android:shortcutLongLabel="@string/sc_expiring_long">
+        <intent android:action="android.intent.action.VIEW" android:data="kinvault://expiring"
+            android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/aliases_expiring" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut android:shortcutId="insights" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_insights" android:shortcutLongLabel="@string/sc_insights_long">
+        <intent android:action="android.intent.action.VIEW" android:data="kinvault://insights"
+            android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/aliases_insights" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut android:shortcutId="bills" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_bills" android:shortcutLongLabel="@string/sc_bills_long">
+        <intent android:action="android.intent.action.VIEW" android:data="kinvault://money/upcoming"
+            android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="@array/aliases_bills" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut android:shortcutId="fuel" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_fuel" android:shortcutLongLabel="@string/sc_fuel_long">
+        <intent android:action="android.intent.action.VIEW" android:data="kinvault://add/fuel"
+            android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity" />
+    </shortcut>
+
+    <!-- ===== App Actions capabilities (built-in intents) ===== -->
+
+    <!-- "Open Kinvault insights", "Open my bills in Kinvault" -->
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity">
+            <url-template android:value="kinvault://feature{?feature}" />
+            <parameter android:name="feature" android:key="feature" android:mimeType="https://schema.org/Text" />
+        </intent>
+    </capability>
+
+    <!-- "Search Kinvault for passport" -->
+    <capability android:name="actions.intent.GET_THING">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity">
+            <url-template android:value="kinvault://search{?q}" />
+            <parameter android:name="thing.name" android:key="q" android:mimeType="https://schema.org/Text" />
+        </intent>
+    </capability>
+
+    <!-- "Add a fuel fill-up in Kinvault", "Create a bill in Kinvault" -->
+    <capability android:name="actions.intent.CREATE_THING">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kinvault.app" android:targetClass="com.kinvault.app.MainActivity">
+            <url-template android:value="kinvault://create{?thing}" />
+            <parameter android:name="thing.name" android:key="thing" android:mimeType="https://schema.org/Text" />
+        </intent>
+    </capability>
+</shortcuts>

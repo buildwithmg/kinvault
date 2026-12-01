@@ -1,0 +1,7 @@
+Generated with the built-in image_gen tool.
+Master: docs/design/kinvault-icon.png
+Android resource: app/src/main/res/drawable-nodpi/kinvault_launcher.png
+The master was resized to 432 x 432 for the 108dp adaptive icon foreground.
+
+Prompt:
+Use case: logo-brand. Create a premium Android app launcher icon for KinVault, a private family organizer for identity documents, money, vehicles and reminders. Full square canvas, edge-to-edge deep charcoal #111312 background, no rounded outer mask. One beautifully proportioned central abstract K monogram made from a continuous softly rounded lime #C6F04A ribbon, subtly suggesting a protective vault doorway with a nested document. Refined geometric silhouette, restrained satin dimensionality and subtle light, bold legible shape at small sizes, luxurious contemporary product identity. Mark centered and contained within central 58% of canvas so Android adaptive masks cannot crop it. No text, no letters besides abstract K symbol, no extra icons, no watermark, no mockup, no border. Square 1024px.

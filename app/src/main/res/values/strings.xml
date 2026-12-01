@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_expiring">Expiring</string>
+    <string name="sc_expiring_long">What is expiring soon</string>
+    <string name="sc_insights">Insights</string>
+    <string name="sc_insights_long">Readiness score and charts</string>
+    <string name="sc_fuel">Log fuel</string>
+    <string name="sc_fuel_long">Add a fuel fill-up</string>
+    <string name="sc_bills">Upcoming bills</string>
+    <string name="sc_bills_long">Rent, car wash and other bills due</string>
+    <string-array name="aliases_expiring">
+        <item>expiring</item><item>expiry</item><item>expiring documents</item><item>renewals</item>
+    </string-array>
+    <string-array name="aliases_insights">
+        <item>insights</item><item>readiness score</item><item>analytics</item><item>my score</item>
+    </string-array>
+    <string-array name="aliases_bills">
+        <item>upcoming bills</item><item>bills</item><item>upcoming payments</item><item>rent</item>
+    </string-array>
+    <string name="widget_desc">Flip through your readiness, expiries and next payment. Tap the card for the next one.</string>
+</resources>
