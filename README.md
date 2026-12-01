@@ -97,5 +97,8 @@ docs/               integration notes and design assets
 Data never leaves the phone unless you set up the backup file. No analytics, no ads, no accounts.
 The `INTERNET` permission exists only so Android can sync your chosen backup file through Drive.
 
+## License
+MIT, see [LICENSE](LICENSE). Bug reports and ideas are welcome in Issues and Discussions.
+
 ## Screenshots
 Screenshots live in [docs/screenshots](docs/screenshots).
